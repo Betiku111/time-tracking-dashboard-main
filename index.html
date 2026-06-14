@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  
+  <title>Frontend Mentor | Time tracking dashboard</title>
+
+
+<body>
+
+  <main class="container">
+    <div class="dashboard-grid">
+      
+      <!-- User Profile Card -->
+      <section class="profile-card">
+        <div class="user-info">
+          <img src="./images/image-jeremy.png" alt="Jeremy Robson" class="profile-img">
+          <div class="user-text">
+            <p>Report for</p>
+            <h1>Jeremy Robson</h1>
+          </div>
+        </div>
+        <nav class="time-filters">
+          <button class="filter-btn" data-timeframe="daily">Daily</button>
+          <button class="filter-btn active" data-timeframe="weekly">Weekly</button>
+          <button class="filter-btn" data-timeframe="monthly">Monthly</button>
+        </nav>
+      </section>
+
+      <!-- Activity Cards will be injected here by script.js -->
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+ 
+  
+</body>
+</html>
